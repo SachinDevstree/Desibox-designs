@@ -1,0 +1,50 @@
+{
+  "expo": {
+    "name": "Desibox",
+    "slug": "desibox",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "scheme": "desibox",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#E31837"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.desibox.app",
+      "infoPlist": {
+        "NSCameraUsageDescription": "Desibox needs camera access to scan food and find recipes",
+        "NSMicrophoneUsageDescription": "Desibox needs microphone access for voice ordering",
+        "NSPhotoLibraryUsageDescription": "Desibox needs photo access to analyze food images"
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#E31837"
+      },
+      "package": "com.desibox.app",
+      "permissions": [
+        "android.permission.CAMERA",
+        "android.permission.RECORD_AUDIO"
+      ]
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "static",
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-camera",
+      "expo-image-picker"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
